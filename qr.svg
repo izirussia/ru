@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Декоративная QR-иллюстрация">
+  <rect width="512" height="512" rx="48" fill="#30303f"/>
+  <rect x="34" y="35" width="444" height="442" rx="48" fill="#fff"/>
+  <g fill="#11121d">
+    <path d="M98 67h38a30 30 0 0 1 30 30v38a30 30 0 0 1-30 30H98a30 30 0 0 1-30-30V97a30 30 0 0 1 30-30zm3 13a18 18 0 0 0-18 18v42a18 18 0 0 0 18 18h32a18 18 0 0 0 18-18V98a18 18 0 0 0-18-18z"/>
+    <circle cx="117" cy="117" r="18"/>
+    <path d="M376 67h38a30 30 0 0 1 30 30v38a30 30 0 0 1-30 30h-38a30 30 0 0 1-30-30V97a30 30 0 0 1 30-30zm3 13a18 18 0 0 0-18 18v42a18 18 0 0 0 18 18h32a18 18 0 0 0 18-18V98a18 18 0 0 0-18-18z"/>
+    <circle cx="395" cy="117" r="18"/>
+    <path d="M98 365h38a30 30 0 0 1 30 30v38a30 30 0 0 1-30 30H98a30 30 0 0 1-30-30v-38a30 30 0 0 1 30-30zm3 13a18 18 0 0 0-18 18v32a18 18 0 0 0 18 18h32a18 18 0 0 0 18-18v-32a18 18 0 0 0-18-18z"/>
+    <circle cx="117" cy="414" r="18"/>
+  </g>
+  <defs><pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="4.1" fill="#11121d"/></pattern></defs>
+  <path fill="url(#dots)" d="M160 66h190v100H160zM66 160h120v190H66zM160 180h285v175H160zM180 355h280v101H180zM350 160h96v70h-96z"/>
+  <g fill="#fff"><rect x="169" y="72" width="12" height="18"/><rect x="199" y="100" width="12" height="18"/><rect x="229" y="72" width="12" height="28"/><rect x="259" y="100" width="12" height="18"/><rect x="289" y="72" width="12" height="18"/><rect x="319" y="100" width="12" height="18"/><rect x="74" y="173" width="18" height="12"/><rect x="104" y="203" width="18" height="12"/><rect x="134" y="173" width="18" height="12"/><rect x="74" y="233" width="18" height="12"/><rect x="134" y="263" width="18" height="12"/><rect x="74" y="293" width="18" height="12"/><rect x="170" y="190" width="18" height="12"/><rect x="200" y="220" width="18" height="12"/><rect x="230" y="190" width="18" height="12"/><rect x="290" y="220" width="18" height="12"/><rect x="320" y="190" width="18" height="12"/><rect x="380" y="250" width="18" height="12"/><rect x="410" y="280" width="18" height="12"/><rect x="190" y="370" width="18" height="12"/><rect x="220" y="400" width="18" height="12"/><rect x="250" y="370" width="18" height="12"/><rect x="310" y="400" width="18" height="12"/><rect x="340" y="370" width="18" height="12"/><rect x="400" y="415" width="18" height="12"/></g>
+  <path d="M256 213 291 232v45l-35 20-35-20v-45z" fill="#36b9b2"/>
+  <path d="M240 245h32m-16-8v29m-13-15c8 5 18 5 26 0m-26 8c8 5 18 5 26 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+</svg>
